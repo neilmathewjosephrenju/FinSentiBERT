@@ -1,0 +1,7 @@
+transformers
+pandas
+numpy
+matplotlib
+yfinance
+ipykernel
+scikit-learn
